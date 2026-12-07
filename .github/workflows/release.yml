@@ -23,7 +23,7 @@ on:
   workflow_dispatch:
 
 env:
-  GO_VERSION: "1.22.2"
+  GO_VERSION: "1.26"
 
 jobs:
   # Shell out the GitHub release for the tag so the per-platform publish jobs

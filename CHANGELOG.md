@@ -1,3 +1,6 @@
+## [v2.22.4] - 2026-12-06
+- chore: **base images updated.** The builder moves `golang:1.23-alpine` → `golang:1.26-alpine`; the runtime stage pins `alpine:3.25` instead of floating `alpine:latest` so builds are reproducible; `demo/Dockerfile` moves to `node:24-alpine`; CI `GO_VERSION` 1.22.2 → 1.26.
+
 ## [v2.22.3] - 2026-09-16
 
 ### Fixed

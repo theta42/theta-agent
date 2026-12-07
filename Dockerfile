@@ -1,5 +1,5 @@
 # Multi-stage build for minimal runtime image
-FROM golang:1.23-alpine AS builder
+FROM golang:1.26-alpine AS builder
 
 # Install build dependencies
 RUN apk add --no-cache git
@@ -12,7 +12,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -v -o theta-agent .
 
 # Final runtime image
-FROM alpine:latest
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates
 
 WORKDIR /
